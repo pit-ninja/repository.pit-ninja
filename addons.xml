@@ -1,20 +1,6 @@
 <?xml version='1.0' encoding='utf-8'?>
 <addons>
-  <addon id="repository.pit-ninja" name="PitNinja" version="1.0.0" provider-name="PitNinja">
-    <extension point="xbmc.addon.repository" name="PitNinja">
-      <dir>
-        <info compressed="false">https://pit-ninja.github.io/repository.pit-ninja/addons.xml</info>
-        <checksum>https://pit-ninja.github.io/repository.pit-ninja/addons.xml.md5</checksum>
-        <datadir zip="true">https://pit-ninja.github.io/repository.pit-ninja/</datadir>
-      </dir>
-    </extension>
-    <extension point="xbmc.addon.metadata">
-      <summary>PitNinja</summary>
-      <description>Hosting a custom AF3 fork for p3i with more to come.</description>
-      <platform>all</platform>
-    </extension>
-  </addon>
-  <addon id="skin.arctic.fuse.3" name="Arctic Fuse 3 (p3i)" provider-name="jurialmunkey, jamal2362, swmarks" version="68.3.5.12">
+  <addon id="skin.arctic.fuse.3" name="Arctic Fuse 3 (p3i)" provider-name="jurialmunkey, jamal2362, swmarks" version="69.3.5.12">
     <requires>
       <import addon="xbmc.gui" version="5.17.0" />
       <import addon="script.skinvariables" version="2.3.15" />
@@ -96,6 +82,20 @@ v13.3.0.3 (2026-07-18)
         <screenshot>resources/screenshots/screenshot-03.jpg</screenshot>
         <screenshot>resources/screenshots/screenshot-04.jpg</screenshot>
       </assets>
+    </extension>
+  </addon>
+  <addon id="repository.pit-ninja" name="PitNinja" version="1.0.0" provider-name="PitNinja">
+    <extension point="xbmc.addon.repository" name="PitNinja">
+      <dir>
+        <info compressed="false">https://pit-ninja.github.io/repository.pit-ninja/addons.xml</info>
+        <checksum>https://pit-ninja.github.io/repository.pit-ninja/addons.xml.md5</checksum>
+        <datadir zip="true">https://pit-ninja.github.io/repository.pit-ninja/</datadir>
+      </dir>
+    </extension>
+    <extension point="xbmc.addon.metadata">
+      <summary>PitNinja</summary>
+      <description>Hosting a custom AF3 fork for p3i with more to come.</description>
+      <platform>all</platform>
     </extension>
   </addon>
 </addons>
